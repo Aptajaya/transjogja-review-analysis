@@ -1,0 +1,5 @@
+﻿Algoritma,Accuracy,Precision,Recall,F1-Score,Macro F1,CV 5-Fold Accuracy
+Naive Bayes,0.736,0.7344,0.736,0.7328,0.7241,0.7392
+SVM,0.728,0.7269,0.728,0.7272,0.7201,0.7504
+Logistic Regression,0.72,0.7183,0.72,0.7152,0.7052,0.7392
+Decision Tree,0.664,0.664,0.664,0.664,0.6561,0.6544

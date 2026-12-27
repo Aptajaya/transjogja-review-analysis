@@ -1,0 +1,4 @@
+﻿topik_id,nama_topik,kata_kunci_utama,kata_kunci_dan_bobot,jumlah_ulasan,rata_rata_rating,persentase (%)
+1,Topik 1,"bus, jalur, tunggu, jam, armada, peta, tunggu bus, berangkat, arah, bus jalur","bus (0.096), jalur (0.060), tunggu (0.047), jam (0.045), armada (0.021), peta (0.018), tunggu bus (0.014), berangkat (0.013), arah (0.012), bus jalur (0.012)",126,2.89,25.61
+2,Topik 2,"bus, rute, halte, lokasi, posisi, jalan, posisi bus, error, lokasi bus, update","bus (0.140), rute (0.072), halte (0.051), lokasi (0.032), posisi (0.024), jalan (0.020), posisi bus (0.017), error (0.016), lokasi bus (0.015), update (0.015)",219,3.02,44.51
+3,Topik 3,"bantu, bagus, fitur, layan, saran, tracking, nyaman, bayar, mudah, realtime","bantu (0.095), bagus (0.060), fitur (0.034), layan (0.029), saran (0.027), tracking (0.023), nyaman (0.019), bayar (0.019), mudah (0.016), realtime (0.016)",147,4.01,29.88

@@ -1,0 +1,126 @@
+﻿content,score,text_final,label_aktual,pred_naive_bayes,pred_decision_tree,pred_logistic_regression,pred_svm
+Benar membantu u/ org luar Jogja. 🙏,5,bantu org,Positif,Positif,Positif,Positif,Positif
+aplikasi memiliki fitur untuk mencari lokasi tujuan tetapi kita harus menghafal halte dan entah itu kode dan nama halte tersebut agar kita tahu tujuan kita,4,milik fitur cari lokasi hafal halte kode nama halte,Positif,Negatif,Negatif,Negatif,Negatif
+Aplikasi penipuan,5,tipu,Positif,Positif,Positif,Positif,Positif
+tolong pastikan semua bus gps/mapsnya aktif donkk,1,bus gps mapsnya aktif donkk,Negatif,Negatif,Negatif,Negatif,Negatif
+Terimakasih atas pelayanan selama inj,5,layan inj,Positif,Positif,Positif,Positif,Positif
+Eror kalau mau buka rute ke lokasi tujuan,3,error buka rute lokasi,Negatif,Negatif,Positif,Negatif,Negatif
+"Ngapain sih maksa harus nyalain lokasi? Ngabisin batre, padahal sy bisa baca map & 90% of the time tau lokasi.",2,ngapain maksa nyalain lokasi ngabisin batre baca peta the time lokasi,Negatif,Positif,Negatif,Negatif,Negatif
+Ga bisa login via email.,1,login via email,Negatif,Negatif,Negatif,Negatif,Negatif
+pemberhentian pasar jambon dan SPBU trihanggo bisa gak ya kak,4,henti pasar jambon spbu trihanggo,Positif,Positif,Positif,Positif,Positif
+"Nyaman,Murah & Sangat Membantu warga jogja..& Wisata jogja trimakasih. oh ya.kalo boleh usul... ada jalur yg melintasi RS P.senopati Bantul,manding & Komplek perkantoran bantul. ats perhatiannya saya ucapkan Trimakasih.",5,nyaman murah bantu warga wisata trimakasih usul jalur lintas senopati bantul manding komplek kantor bantul ats perhati trimakasih,Positif,Positif,Positif,Positif,Positif
+"solusi untuk pengurai kemacetan dan biar gak parkir kendaraan waktu musim liburan, kendaraan titipkan di hotel aja",5,solusi urai macet parkir kendara musim libur kendara titip hotel,Positif,Positif,Positif,Positif,Negatif
+"masih banyak yg perlu di benahi... masih ada JURUSAN2 yg belum tercatat di aplikasi dan SPOT2 HALTE yg belum tercatat di jurusan tersebut,,contohnya jurusan gamping-ngabean via lapangan kasihan.dan juga ktka kita mensearch destinasi di kolom pencarian,aplikasi tidak bekerja menunjukkan panduan halte2 terdekat dan cenderung ngawur.justru aplikasi moovit malah yg menunjukkan kita..dan juga jurusan PAKEM juga belum tercatat.dan TJ ini lucu sih,kdg sampe lewat jalan2 kampung tp nggk ada halte",2,benah jurus catat spot halte catat jurus contoh jurus gamping ngabean via lapang kasihan ktka mensearch destinasi kolom cari pandu halte cenderung ngawur moovit jurus pakem catat lucu kdg jalan kampung nggk halte,Negatif,Positif,Negatif,Positif,Positif
+real aplikasi TRIms,5,real trims,Positif,Positif,Positif,Positif,Positif
+"Bisnya ngebug ga jalan, jadi kurang yakin bus sudah sampai mana. Terus ga bisa zoom in zoom out leluasa (kadang bisa kadang ga bisa) enak versi lama, bisa zoom in zoom out lancar sama bus berubah sesuai lokasi.",3,bus bug jalan bus zoom zoom out leluasa versi zoom zoom out lancar bus ubah sesuai lokasi,Negatif,Negatif,Negatif,Negatif,Negatif
+tingkatkan pelayanan...,4,tingkat layan,Positif,Negatif,Positif,Positif,Positif
+"Kadang nge bug, posisi semua bus stuck ga gerak ditunggu sampe 5 menit pun",1,nge bug posisi bus stuck gerak tunggu menit,Negatif,Negatif,Negatif,Negatif,Negatif
+pelayanan bagus dan harga terjangkau walaupun kadang penuh banget,4,layan bagus harga jangkau penuh,Positif,Positif,Positif,Positif,Positif
+"Hai ,saya nazanda r.",4,nazanda,Positif,Positif,Positif,Positif,Positif
+I love this apps,5,love this,Positif,Positif,Positif,Positif,Positif
+no comment .. mungkin tingkatkan saja pelayanan bus trans jogja nya atau tambahkan fitur top saldo atau layanan pembuatan kartu TJ secara mandiri melalui aplikasi ini ... atau udah ada tapi saya gaa tau???? begitu saja .,5,comment tingkat layan bus fitur top saldo layan kartu mandiri gaa,Positif,Positif,Negatif,Positif,Positif
+"Tolong dibenahi lagi untuk rute 8. Yang dari utara/Jl. Suryowijayan tidak belok kiri ke jalan MT Haryono, tapi lurus ke Jl Bantul.",4,benah rute utara suryowijayan belok kiri jalan haryono lurus bantul,Positif,Positif,Positif,Positif,Positif
+"Dari segi UI udah cakep ini mah, sayangnya untuk UX masih kurang. Rekomendasi rutenya aneh, masa disuruh turun di bus stop yang jauh dari tujuan, padahal ada bus stop yang lebih dekat. Kasian kalau emang orangnya gatau rute. Sementara melipir dulu ke app sebelah yang lebih akurat",4,segi tampil cakep mah sayang tampil rekomendasi rute aneh suruh turun bus stop bus stop kasi emang gatau rute melipir belah akurat,Positif,Negatif,Negatif,Negatif,Negatif
+"Tambahkan armada bus dari stasiun Tugu menuju RSUP sardjito, Bus selalu penuh terus, ditolak. Terutama jam 07.30 sampai jam 9 lebih ditolak terus",1,armada bus stasiun tugu rsup sardjito bus penuh tolak jam jam tolak,Negatif,Negatif,Negatif,Negatif,Negatif
+TIDAK BISA LOGINN,2,loginn,Negatif,Positif,Positif,Positif,Positif
+Gak suka metoda pembayaran hanya pakai satu saja: astrapay. Semoga ditambah yg lain yg banyak digunakan orang-orang,3,suka metoda bayar astrapay,Negatif,Negatif,Positif,Positif,Positif
+aplikasi yang sangat membantu buat tracking posisi bus transjogja jadi gak bakal telat,5,bantu tracking posisi bus telat,Positif,Positif,Positif,Positif,Positif
+Pelayanan kurang baik,1,layan,Negatif,Positif,Positif,Positif,Positif
+Setelah diperbaiki malah semakin parah. Sekarang tidak bisa untuk memantau pergerakan bus.,2,parah pantau gera bus,Negatif,Negatif,Negatif,Negatif,Negatif
+bagus,5,bagus,Positif,Positif,Positif,Positif,Positif
+kalo boleh untuk penggunaan data nya dikurangi 🙏🏻,4,data rang,Positif,Negatif,Negatif,Negatif,Negatif
+Posisi bus tidak update secara berkala,3,posisi bus update,Negatif,Negatif,Negatif,Negatif,Negatif
+Aplikasi Rute Bus terbaik yg pernah ada. Sangat memudahkan wisatawan,5,rute bus mudah wisatawan,Positif,Positif,Positif,Positif,Positif
+"Secara fungsi sangat bagus, membantu sekali karena bisa track semua bus. Sayangnya seringkali GPS tidak update dan rute yang disediakan malah mutar-mutar.",4,fungsi bagus bantu track bus sayang seringkali gps update rute sedia mutar mutar,Positif,Positif,Negatif,Positif,Positif
+tolong lah untuk 2b kalo hujan masa jeda sampai 1 jam lebih biasa cmn 15-20mntan saya mau berangkat dan pulang sekolah jadi nunggu lama,3,hujan jeda jam cmn mntan berangkat pulang sekolah tunggu,Negatif,Positif,Positif,Positif,Positif
+aku ketinggalan bus gara gara ngak semua bus ke track di aplikasi,1,tinggal bus gara gara ngak bus track,Negatif,Negatif,Negatif,Negatif,Negatif
+bagus,5,bagus,Positif,Positif,Positif,Positif,Positif
+"Gk usah adain teman bus dong, transit ganti bus ttp bayar. Kaya dl lagi aja, trqns jogja tok. Udh jalan sama aja lama, mikir tadi make gojek aja kalo tau suruh bayar 2x",1,adain teman bus transit ganti bus ttp bayar kaya trqns tok jalan mikir gojek suruh bayar,Negatif,Negatif,Negatif,Negatif,Negatif
+"Harusnya ada fitur pengaturan profilnya, dan ditambah fitur fitur yang lainnya. Di udate lagi fiturnya, diperbaiki bug bug yang ada supaya bisa berjalan dengan baik, dan semua penggunanya juga menjadi tenang dan nyaman terima kasih.",3,fitur atur profil fitur fitur udate fiturnya bug bug jalan tenang nyaman,Negatif,Positif,Negatif,Positif,Negatif
+aplikase bangsat,1,aplikase bangsat,Negatif,Positif,Positif,Positif,Positif
+ADMIN TOLONG DIPERBARUI LAGI DONG INI RUTENYA GAK SESUAI AKU JADI BINGUNG,5,rute sesuai bingung,Positif,Negatif,Negatif,Negatif,Negatif
+"Versi terbaru dari apps ini udah cukup bagus. Saran untuk lebih baik lagi, tolong masukin juga tracking ""Teman Bus"". saya selalu repot harus download 2 apps yaitu dri ""teman bus"" sama transjogja, setiap saya harus pindah moda beda operator bus",4,versi bagus saran masukin tracking teman bus repot unduh teman bus pindah moda beda operator bus,Positif,Negatif,Positif,Negatif,Negatif
+mantap,5,mantap,Positif,Positif,Positif,Positif,Positif
+"pelayanan bagus , terbaik",5,layan bagus,Positif,Positif,Positif,Positif,Positif
+menghemat biaya,5,hemat biaya,Positif,Positif,Positif,Positif,Positif
+Ada rute bis yang belum diupdate. Tapi berguna banget buat tau bis dah sampai mana..,5,rute bus update bus,Positif,Positif,Negatif,Positif,Positif
+akurat,5,akurat,Positif,Positif,Positif,Positif,Negatif
+Aplikasi nya eror truss,1,error truss,Negatif,Negatif,Negatif,Negatif,Negatif
+"Makin bagus, saran ada info driver & kernet",5,bagus saran info sopir kernet,Positif,Positif,Negatif,Positif,Positif
+informatif dan sesuai,5,informatif sesuai,Positif,Positif,Positif,Positif,Positif
+Ada masalah tidak terhubung dengan server,4,hubung server,Positif,Negatif,Negatif,Negatif,Negatif
+"saya pribadi, terbantu akan adanya Transjogja ini.. karena pelayan, pelacak rutenya sesuai dengan armadanya.. akan tetapi, apa bisa mengupgrade jumlah penumpang yang di apk dengan yang ada di armada.. karena, saya merasa terbantu dengan melihat apk, mana armada yang penuh mana armada yang masih ada ruang🙏🏻 lainnya sih udah baik",5,pribadi bantu layan lacak rute sesuai armada mengupgrade penumpang armada bantu armada penuh armada ruang,Positif,Positif,Positif,Positif,Positif
+Gk di-update,1,update,Negatif,Negatif,Negatif,Negatif,Negatif
+"Enak versi lama ;( kmrn naik TJ niat mau turun di PDAM Gemawang dari arah selatan , liat di aplikasi nya oke ada halte nya buat turun di PDAM dr arah selatan, EH PADA KENYATAANNYA TERNYATA HALTE SEBELAH KIRI TUH GAADA ( dr arah selatan) ada nya cuma sebelah kanan aja . PADAHAL DI APLIKASI TJ NYA ADA 😭😭😭😭😭KESELLL kadang suka eror pas d kos liat tj nya masih jauh jd nyantai eh pas udh sampe halte diliat lg ternyata bus nya dah lewat 🥲",3,versi kmrn niat turun pdam gawang arah selatan oke halte turun pdam arah selatan halte belah kiri gaada arah selatan belah kanan kesel suka error kos nyantai halte liat bus,Negatif,Negatif,Negatif,Positif,Positif
+Trans Jogja Top Mantap Is The Best,5,top mantap the best,Positif,Positif,Positif,Positif,Positif
+"aplikasi ini minta mengelola prangkat telepon, saya tapi saya tolak!!!!!! jika komentar saya di hapus brarti benar hati2 penyadapan???",1,kelola prangkat telepon tolak komentar hapus brarti hati sadap,Negatif,Negatif,Positif,Negatif,Negatif
+Terbaiiiiikkkkk....! Live tracking mantab,5,live tracking mantab,Positif,Positif,Negatif,Positif,Positif
+Mantap,5,mantap,Positif,Positif,Positif,Positif,Positif
+sering tidak dapat membuka map online padahal jaringan dan internet bagus,1,buka peta online jaring internet bagus,Negatif,Positif,Positif,Positif,Positif
+Tidak ada informasi apapun yg bisa dimanfaatkan dari app ini,1,informasi manfaat,Negatif,Positif,Positif,Positif,Positif
+Ibuku bekerja di Trans jogja loh,5,loh,Positif,Positif,Positif,Positif,Positif
+bagus 👍🏻,5,bagus,Positif,Positif,Positif,Positif,Positif
+"mungkin driver sama pramugaranya bisa dibriefing lagi dalam melayani customer,, jika customer ingin menaiki bus jangan langsung pergi berhenti dulu sebentar biarkan customer naik dulu jangan langsung ditinggal pergi, udah nunggunya lama banget ketika tiba di depan mata posisinya jalanan masih lenggang bgt & kursi di dlm bus lempeng, bukan itu aja jamnya juga masih jam kerja sekitar jam 3an tiba² langsung ninggalin customer. Bus 5A pokoknya kesel bgt udah nunggunya hampir 1 jam",2,sopir pramugara dibriefing layan customer customer bus pergi henti sebentar biar customer tinggal pergi nunggunya posisi jalan lenggang kursi dlm bus lempeng jam jam jam ninggalin customer bus pokok kesel nunggunya jam,Negatif,Negatif,Negatif,Negatif,Negatif
+berhari-hari error ga niat memperbaiki? mengganggu sekali bagi yg tiap saat pake app buat tracking TJ,4,error niat ganggu tracking,Positif,Negatif,Negatif,Negatif,Negatif
+"Sangat berguna, apalagi kalau bisa dilengkapi dengan fitur e-pay dari aplikasi.",5,lengkap fitur pay,Positif,Positif,Positif,Positif,Positif
+mendukung banget meskipun kita sendiri harus tau jalur situ tuk pas kedatangan bus nya👍,5,dukung jalur situ tuk bus,Positif,Negatif,Negatif,Negatif,Negatif
+"Supir dan kondektur buta, ada yang menunggu di halte malah dilewati begitu saja",1,sopir kondektur buta tunggu halte,Negatif,Positif,Positif,Positif,Positif
+buka 24jam dong,5,buka jam,Positif,Negatif,Positif,Negatif,Negatif
+bagus👍,5,bagus,Positif,Positif,Positif,Positif,Positif
+Good transportation public,5,good transportation public,Positif,Positif,Positif,Positif,Positif
+"mau login aja susah, karang suruh pake email tapi waktu dimasukin nama email dan sandinya malah akun sudah ada di perangkat anda, buat akun baru pun sama saja 🤷‍♀️ trus aja gitu sampe kiamat",1,login susah karang suruh email dimasukin nama email sandi akun perangkat akun trus kiamat,Negatif,Negatif,Negatif,Negatif,Negatif
+"Aplikasi yang tidak dapat diandalkan, tanya ke pwtugas yqng dihalte lebih efektif",1,andal pwtugas yqng halte efektif,Negatif,Positif,Positif,Positif,Positif
+gak keluar rute perjalanan nya. mohon diperbaiki,1,rute jalan,Negatif,Positif,Positif,Positif,Positif
+"mines banyak, jam istirahat melebihi 30 menit, jam keberangkatan gak sesuai",1,mes jam istirahat menit jam berangkat sesuai,Negatif,Negatif,Positif,Negatif,Negatif
+"Kurang responsif layaknya google map, butuh sedikit lagi perbaikan. Aplikasi ini memiliki potensi yang bagus sebenarnya hanya ada beberapa hal yang sudah bisa dilakukan oleh google map yang tidak bisa dilakukan aplikasi ini.",2,responsif layak google peta butuh milik potensi bagus google peta,Negatif,Positif,Positif,Positif,Positif
+payah banget pelayanannya petugas gak ngasih tau klo naiknya gak lewat halte mana bis nya jarang banget pengalaman naik dari madukismo 6A turun ngabean mo naik 3A ke gedongkuning ternyata bis gak brenti di halte tapi sebelum halte padahal udah nanya ke petugasnya alhasil mlongo di halte pas bis hanya lewat doang.,1,payah layan petugas ngasih halte bus jarang alam madukismo turun ngabean gedongkuning bus brenti halte halte nanya tugas alhasil mlongo halte bus doang,Negatif,Negatif,Negatif,Negatif,Negatif
+"okee si buat cari lokasi bis nyaa jadi gaperlu khawatir udah lewat atau belom. tapi bebrapa bis ga kedeteksi dengan benar, tolong diperbaiki yaaa.",4,okee cari lokasi bus nyaa gaperlu khawatir bebrapa bus deteksi,Positif,Negatif,Negatif,Negatif,Negatif
+"Supir Bus melaju dan tidak berhenti di titik poin, padahal saya sudah berdiri di titik poin. Kejadian tgl 4 Oktober 2022. Pkl 18.17 WIB, TJ 3A 03, AB 7730 AK. Titik poin depan Resor Sleman (Sektor Depok Timur)",1,sopir bus laju henti lokasi poin lokasi poin tgl oktober pkl wib lokasi poin resor sleman sektor depok timur,Negatif,Positif,Negatif,Positif,Negatif
+Aplikasi yang sangat membantu sekali untuk track bis Transjogja,5,bantu track bus,Positif,Positif,Negatif,Positif,Positif
+Bus sering rusak terutama jalur 13. Padahal yg beroperasi hanya 4. Otomatis penumpang numpuk. AC jd tidak terasa,1,bus rusak jalur operasi otomatis penumpang numpuk ac,Negatif,Positif,Negatif,Positif,Positif
+aplikasi yang sangat membantu sekali selama di jogja. bisa keliling jogja santai sambil duduk manis,5,bantu keliling santai duduk manis,Positif,Positif,Positif,Positif,Positif
+"1 bapak kurang ramah, saya nanya dicuekin, berlagak amat, klo penumpang nanya dijawab, jangan malah sibuk sendiri, bapak bapak lhoo gimana sihh!! Tata Krama kaga ada? (Terminal Congcat)",1,ramah nanya dicuekin lagak penumpang nanya sibuk lhoo sihh tata krama kaga terminal congcat,Negatif,Positif,Negatif,Positif,Positif
+"utk jalur 8 kenapa portable kronggahan dihilangkan ,padahal membantu bagi yg mau ke rsa UGM,portable sepanjang jl Godean setelah dentes padahal kurang penumpangnya,tp malah ada banyak,kalau alasannya Krn pengerjaan tol,nunggu berapa tahun selesainya,makasih.",5,jalur portable kronggahan hilang bantu rsa ugm portable godean dentes tumpang alas tol tunggu selesai,Positif,Positif,Positif,Positif,Positif
+tolong dong yang di TPB Letjen Suprapto Deket RS gedong tengen rute nya di perjelas lagi. Masa iya semua muncul sampe yang di arah lain muncul. Aku udah kebiasaan nunggu disitu habis pulang kampus. Jadinya sering ke PHP karena gak jelas bis nya muncul kapan.,1,tpb letjen suprapto deket gedong tengen rute muncul arah muncul tunggu situ habis pulang kampus php bus muncul,Negatif,Negatif,Negatif,Negatif,Negatif
+Untuk update berikutnya ditambah fitur check saldo+top up kartu berlangganan reguler dan pelajar tanpa harus ke halte bagi yang ponselnya memiliki fitur NFC,5,update fitur check saldo topup kartu langgan reguler ajar halte ponselnya milik fitur nfc,Positif,Positif,Negatif,Positif,Positif
+sangat membantu dengan real time nya. integrasinya juga oke.,5,bantu realtime integrasi oke,Positif,Positif,Positif,Positif,Positif
+"apk gk jelas, nomer penumpang sering ngebug terus tempat busnya juga sering delay",1,nomer penumpang bug bus delay,Negatif,Negatif,Negatif,Negatif,Negatif
+Perlu dipoles lebih banyak biar joss... Terutama tentang informasi kedatangan bus nya. Overall sangat membantu,5,poles joss informasi bus overall bantu,Positif,Positif,Positif,Positif,Positif
+"Beberapa kali nyasar ngikutin ini app, sekarang pun lg nyasar, niat dr condong catur mau plg ke arah jcm, disuruh naik 2B. Eh gk taunya ini bis muter2 dulu sampe ngabean 😭 dr ngabean hrs hanti bis lg ke 9 😭",1,nyasar ngikutin nyasar niat condong catur plg arah jcm suruh tau bus muter ngabean ngabean hanti bus,Negatif,Negatif,Negatif,Negatif,Negatif
+sangat praktis dan murah,5,praktis murah,Positif,Positif,Positif,Positif,Positif
+Harus menunggu lama,3,tunggu,Negatif,Negatif,Negatif,Negatif,Negatif
+"mudah dimengerti dan mempermudah saya dalam menjalankan aktivitas sehari hari,Terima Kasih Trans Jogja,memang istimewa.sangat sangat menolong 💪🙏",5,mudah erti mudah jalan aktivitas istimewa,Positif,Positif,Positif,Positif,Positif
+"Tolong ditambahkan rute bus Trans Jog yg baru, seperti rute Godean, rute Jakal atas dan rute Jl. Parangtritis Bantul.",5,rute bus jog rute godean rute jakal rute parangtritis bantul,Positif,Positif,Positif,Positif,Positif
+Install >> lihat instruksi >> harus login ? >> Uninstall,5,install instruksi login uninstall,Positif,Negatif,Negatif,Negatif,Negatif
+Aplikasi yang sangat membantu.. akan lebih seru apabila ada jam keberangkatan bis berikutnya 🤗,5,bantu seru jam berangkat bus,Positif,Positif,Positif,Positif,Positif
+"Sangat membantu untuk tahu lokasi bus secara real-time, lebih baik dari versi dahulu yang sangat boros kuota. Kekurangan versi sekarang tidak bisa melihat jumlah penumpang yang ada di bus, padahal sebelumnya bisa.",4,bantu lokasi bus realtime versi boros kuota versi penumpang bus,Positif,Positif,Positif,Positif,Positif
+apk nya bagus tapi saran untuk rute nya di perbanyak agar bisa keliling jogja lebih luas,5,bagus saran rute keliling luas,Positif,Positif,Positif,Positif,Positif
+Lokasi bus real time. Nggak pernah pake fitur lain,5,lokasi bus realtime fitur,Positif,Positif,Positif,Positif,Positif
+very good.Tp mohon di perbanyak portable atau terminalnya.msh merasa kesulitan,5,very good portable terminal sulit,Positif,Positif,Negatif,Positif,Negatif
+"Fitur pencarian bener-bener gak berfungsi semuanya. Oiya, tolong tambahin fitur halte shelter/portabel/tpb terdekat user dong selain bus terdekat, karena pasti membantu banget untuk opsi lokasi nunggu bus",1,fitur cari fungsi oiya tambahin fitur halte halte portabel tpb user bus bantu opsi lokasi tunggu bus,Negatif,Positif,Positif,Positif,Positif
+Bagus,5,bagus,Positif,Positif,Positif,Positif,Positif
+"aku sebutin tujuan, dibilang no data. bro aku mau dari Transmart ke terminal Jombor no data tuh gimana!?",1,sebutin bilang data transmart terminal jombor data,Negatif,Negatif,Negatif,Positif,Negatif
+bis 15 tambahi,4,bus,Positif,Positif,Negatif,Negatif,Negatif
+Petugas tiket bus tidak mau menerima tiket yg dibeli dengan app trans Jogja ini. Yg jelas jelas di app bilangnya tunjukkan kode QR mu kepada petugas tiket bus.,1,petugas tiket bus tiket beli bilang kode qr petugas tiket bus,Negatif,Positif,Negatif,Negatif,Negatif
+lumayan,3,lumayan,Negatif,Positif,Positif,Positif,Positif
+"map busnya ga akurat, merugikan,di lihat masih jauh ternyata sudah lewat, Saya jadi telat berangkat telat pulang lebih dari 2 jam,mohon pelacak busnya di perbaiki lagi",1,peta bus akurat rugi telat berangkat telat pulang jam lacak bus,Negatif,Negatif,Positif,Negatif,Negatif
+"Rute 3B tolong dibenarkan lagi harusnya sampai Bandara Adi Sucipto, bukan cuma sampai di Condong Catur",3,rute bandara adi sucipto condong catur,Negatif,Negatif,Negatif,Negatif,Negatif
+Bisa ekespasi waktu,5,ekespasi,Positif,Positif,Positif,Positif,Positif
+"Kecewa, saya lagi buru2 bisa bisanya bis no 9 gk berhenti di wojo, intinya kernet bis nya suruh buka mata kalo ada halte",1,kecewa buru bus henti wojo inti kernet bus suruh buka halte,Negatif,Negatif,Positif,Negatif,Negatif
+"tolong untuk jalur jalan raya magelang jam operasional dibuka sampai jam 9 malam, krn kami para pekerja sangat susah. Terima kasih....",3,jalur jalan raya magelang jam operasional buka jam malam susah,Negatif,Negatif,Positif,Negatif,Negatif
+istimewa sangat membantu dan memudahkan,5,istimewa bantu mudah,Positif,Positif,Positif,Positif,Positif
+"Membantu, tapi harusnya sepanjang bus berjalan waktu tunggu juga ikut berkurang dong biar ga bingung. Pas jalan bus ya di aplikasi jg gaada pergerakan di gambar busnya. Jd bingung nunggu nya sama aja kya ga pake aplikasi",2,bantu bus jalan tunggu bingung jalan bus gaada gera gambar bus bingung tunggu kya,Negatif,Negatif,Positif,Negatif,Negatif
+no rispek bis 14 cuman 2,1,rispek bus cuman,Negatif,Negatif,Negatif,Negatif,Negatif
+"aplikasi kadang trouble, ngga sesuai tracking bis nya",1,trouble sesuai tracking bus,Negatif,Negatif,Negatif,Negatif,Negatif
+untuk membuat rute perjalanan terintegrasi antar no rute saja masih sulit,3,rute jalan integrasi rute sulit,Negatif,Positif,Negatif,Positif,Positif
+Update tji,4,update tji,Positif,Negatif,Negatif,Negatif,Negatif
+pelayanan nya bagus dan dapat dimengerti,5,layan bagus erti,Positif,Positif,Positif,Positif,Positif
+"bagus, tp kursng lengkap terutama info rute, bisa diupdate berkala sepertinya",5,bagus kursng lengkap info rute update,Positif,Positif,Negatif,Positif,Positif
+"Sangat membantu, hanya saja GPS sering tidak akurat🫠🙏",4,bantu gps akurat,Positif,Positif,Positif,Positif,Positif
+Sering banget error aplikasinya sekarang.padahal lagi dibutuhin banget lihat posisi bus lagi dimana.,2,error dibutuhin posisi bus,Negatif,Negatif,Negatif,Negatif,Negatif
+Mantap,5,mantap,Positif,Positif,Positif,Positif,Positif
+"Aplikasi kebanyakan erornya ketimbang membantunya. Bolak balik cek koneksi internet. Tulisannya kalo ga periksa sambungan internet null, ya periksa sambungan internet 500. Nal nul nal nul mbahmu. Pake wifi ga bs, pake paket data juga gak bisa. Percuma wess, tanya petugas halte aja sudah.",1,eror ketimbang bantu bolak cek koneksi internet tulis periksa sambung internet null periksa sambung internet nal nul nal nul mbah wifi paket data wess petugas halte,Negatif,Negatif,Positif,Positif,Negatif
+baik bagus banget,5,bagus,Positif,Positif,Positif,Positif,Positif
+mantap,5,mantap,Positif,Positif,Positif,Positif,Positif
+Sangat membantu untuk mengetahui kedatangan bus.,5,bantu bus,Positif,Positif,Negatif,Positif,Positif
+"Real-time, sangat membantu.",5,realtime bantu,Positif,Positif,Positif,Positif,Positif
